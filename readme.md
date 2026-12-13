@@ -346,3 +346,5 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 To the extent possible under law, Tom Huang has waived all copyright and
 related or neighboring rights to this work.
+
+:green_heart:[New Tool](https://example.com) :fire::fire::fire::fire::fire: - This is a new tool I'm adding to test the PR.
